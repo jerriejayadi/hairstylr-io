@@ -193,7 +193,10 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="mt-16 text-center text-sm text-muted-foreground">
-          <p>© 2025 HairStylr.io - AI-powered hairstyle visualization</p>
+          <p>
+            © 2025 HairStylr.io - AI-powered hairstyle visualization - By Jerrie
+            Jayadi
+          </p>
         </footer>
       </div>
     </div>
